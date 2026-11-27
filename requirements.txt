@@ -1,0 +1,8 @@
+# Root requirements — notebook analysis + local (non-Docker) dbt runs.
+# The Streamlit dashboard has its own pinned set in dashboard/requirements.txt.
+dbt-core>=1.7.0
+dbt-postgres>=1.7.0
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+psycopg2-binary>=2.9.9

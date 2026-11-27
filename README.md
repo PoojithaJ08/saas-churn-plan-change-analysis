@@ -162,5 +162,5 @@ PostgreSQL 15 · dbt Core 1.7 · Docker Compose · Python 3.11 · GitHub Actions
 
 ---
 
-**Poojitha** · Senior Data Analyst  
-[LinkedIn](#) · [Portfolio](#)
+**Poojitha Krishna Jonnalagadda** · Senior SAP Consultant & Data Engineer  
+[LinkedIn](https://linkedin.com/in/poojithaj11) · [GitHub](https://github.com/PoojithaJ08)
